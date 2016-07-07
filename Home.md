@@ -45,3 +45,33 @@ url：/check_login/
     "s_department":null
 }
 ```
+
+# 2.添加职员接口
+url：/add_staff/
+必带参数：name 姓名<br>
+phone 手机号<br>
+f_department 一级部门<br>
+position_title 职位名<br>
+authority_level 权限等级<br>
+position_level 职务名<br>
+选带参数：
+emergency_phone 紧急联系人电话<br>
+s_department 二级部门<br>
+address 地址<br>
+manager_ID 直接领导ID<br>
+
+成功返回：
+```json
+{
+    "result":"success"
+}
+```
+
+失败返回：
+```json
+{
+    "result":"fail"
+}
+```
+
+示例：同上
