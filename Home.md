@@ -58,7 +58,8 @@ phone 手机号<br>
 f_department 一级部门<br>
 position_title 职位名<br>
 authority_level 权限等级<br>
-position_level 职务名<br>
+position_level 职务名
+
 选带参数：
 emergency_phone 紧急联系人电话<br>
 s_department 二级部门<br>
@@ -79,4 +80,19 @@ manager_ID 直接领导ID<br>
 }
 ```
 
+权限不足返回：
+```json
+{"error_reason": "permission denied", "error_code": 403}
+```
+
+(ps:后面权限不足返回均与此相同）
+
 示例：同上
+
+# 3.显示二级部门人员
+
+url:/show_team_staff/
+
+必带参数:f_department
+
+成功返回:
