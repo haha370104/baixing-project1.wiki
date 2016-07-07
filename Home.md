@@ -15,5 +15,19 @@ url：/check_login/
 方法：POST
 示例成功返回:
 ```json
-{"position_title": "\u563f\u563f", "emergency_phone": null, "phone": "11111111111", "position_level": "\u52a9\u7406", "f_department": "1\u7ea7\u90e8\u95e8", "address": null, "authority_level": 2, "manager_ID": null, "ID": 1, "entry_date": "2016-07-07", "token": "wcsveuWp8i09Ddjh4AlCzKP2xETOQRkU", "employee_name": "\u563f\u563f\u563f", "s_department": null}
+{
+    "position_title":"嘿嘿",
+    "emergency_phone":null,
+    "phone":"11111111111",
+    "position_level":"助理",
+    "f_department":"1级部门",
+    "address":null,
+    "authority_level":2,
+    "manager_ID":null,
+    "ID":1,
+    "entry_date":"2016-07-07",
+    "token":"wcsveuWp8i09Ddjh4AlCzKP2xETOQRkU",
+    "employee_name":"嘿嘿嘿",
+    "s_department":null
+}
 ```
