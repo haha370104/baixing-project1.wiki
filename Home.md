@@ -96,3 +96,31 @@ url:/show_team_staff/
 必带参数:f_department
 
 成功返回:
+```json
+{"result": [{"人员详细信息，基本同1，具体看下方示例"}]}
+```
+
+权限不足返回:
+同上
+
+成功示例：
+```json
+{
+    "result":[
+        {
+            "ID":1,
+            "emergency_phone":null,
+            "authority_level":2,
+            "manager_ID":null,
+            "position_title":"嘿嘿",
+            "employee_name":"嘿嘿嘿",
+            "phone":"11111111111",
+            "address":null,
+            "f_department":"1级部门",
+            "position_level":"助理",
+            "s_department":null,
+            "entry_date":"2016-07-07"
+        }
+    ]
+}
+```
