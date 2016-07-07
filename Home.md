@@ -129,7 +129,7 @@ url:/show_team_staff/
 }
 ```
 
-# 3.查看一级部门员工
+# 4.查看一级部门员工
 url:/show_staff/
 
 必带参数：
@@ -137,7 +137,7 @@ url:/show_staff/
 
 其余同上
 
-# 4.查询所有员工
+# 5.查询所有员工
 url:/show_department_staff/<int:start>/<int:size>/
 
 必带参数：start，size
@@ -145,7 +145,7 @@ url:/show_department_staff/<int:start>/<int:size>/
 
 其余同上
 
-# 5.修改员工（别人）信息
+# 6.修改员工（别人）信息
 url:/edit_staff/
 
 必带参数：ID，detail
@@ -164,7 +164,7 @@ detail格式为json格式，key参考上方获得的员工信息名，需要一�
 
 方法：POST
 
-# 6.删除员工
+# 7.删除员工
 
 url:/delete_staff/
 
@@ -180,11 +180,11 @@ url:/delete_staff/
 {"result": "No such a staff with posted ID"}
 ```
 
-# 7.修改自己信息
+# 8.修改自己信息
 
-同5
+同6
 
-# 8.修改密码
+# 9.修改密码
 
 url:/change_password/
 
@@ -197,7 +197,7 @@ url:/change_password/
 
 失败同上
 
-# 9.登出
+# 10.登出
 
 url:/logout/
 
