@@ -5,12 +5,26 @@ url：/check_login/
 必带参数：phone（字符串），password（字符串）
 成功返回：
 ```json
-{"position_title": "职位名", "emergency_phone": "紧急联系人电话", "phone": "自己电话", "position_level": "职位", "f_department": "1级部门", "address": "住址", "authority_level": "权限等级（int）", "manager_ID": "领导ID（int)", "ID": "自己ID（int）", "entry_date": "入职日期", "token": "token验证", "employee_name": "姓名", "s_department": "耳机部门"}
+{
+    "position_title":"职位名",
+    "emergency_phone":"紧急联系人电话",
+    "phone":"自己电话",
+    "position_level":"职位",
+    "f_department":"1级部门",
+    "address":"住址",
+    "authority_level":"权限等级（int）",
+    "manager_ID":"领导ID（int)",
+    "ID":"自己ID（int）",
+    "entry_date":"入职日期",
+    "token":"token验证",
+    "employee_name":"姓名",
+    "s_department":"耳机部门"
+}
 ```
 
 失败返回：
 ```json
-{'error_code': 404, 'error_result': '账号不存在或密码错误,请重试'}
+{"error_code": 404, "error_result": "账号不存在或密码错误,请重试"}
 ```
 方法：POST
 示例成功返回:
