@@ -1,5 +1,6 @@
 Welcome to the baixing-project1 wiki!
 
+接口文档
 # 0.权限说明
 
     '/logout/': 需要已经登录
@@ -13,7 +14,6 @@ Welcome to the baixing-project1 wiki!
     '/change_password/': 需要已经登录且是写自己
     '/edit_profile/': 需要已经登录且是写自己
 
-接口文档
 # 1.登陆接口
 
 url：/check_login/
