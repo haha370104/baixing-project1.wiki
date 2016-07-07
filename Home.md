@@ -1,8 +1,11 @@
 Welcome to the baixing-project1 wiki!
 接口文档
 # 1.登陆接口
+
 url：/check_login/
+
 必带参数：phone（字符串），password（字符串）
+
 成功返回：
 ```json
 {
@@ -47,7 +50,9 @@ url：/check_login/
 ```
 
 # 2.添加职员接口
+
 url：/add_staff/
+
 必带参数：name 姓名<br>
 phone 手机号<br>
 f_department 一级部门<br>
