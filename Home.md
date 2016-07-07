@@ -66,6 +66,8 @@ s_department 二级部门<br>
 address 地址<br>
 manager_ID 直接领导ID<br>
 
+方法：POST
+
 成功返回：
 ```json
 {
@@ -93,7 +95,9 @@ manager_ID 直接领导ID<br>
 
 url:/show_team_staff/
 
-必带参数:f_department
+必带参数:
+一级部门名 f_department<br>
+二级部门名 s_department<br>
 
 成功返回:
 ```json
@@ -123,4 +127,83 @@ url:/show_team_staff/
         }
     ]
 }
+```
+
+# 3.查看一级部门员工
+url:/show_staff/
+
+必带参数：
+一级部门名 f_department<br>
+
+其余同上
+
+# 4.查询所有员工
+url:/show_department_staff/<int:start>/<int:size>/
+
+必带参数：start，size
+（ps：写在路径中，如/show_department_staff/1/20/，就是从第一条开始，总共输出20条）
+
+其余同上
+
+# 5.修改员工（别人）信息
+url:/edit_staff/
+
+必带参数：ID，detail
+
+detail格式为json格式，key参考上方获得的员工信息名，需要一致
+
+成功返回：
+```json
+{"result": "update success"}
+```
+
+失败返回：
+```json
+{"result": "No such a staff with posted ID"}
+```
+
+方法：POST
+
+# 6.删除员工
+
+url:/delete_staff/
+
+必带参数：ID
+
+成功返回：
+```json
+{"result": "delete success"}
+```
+
+失败返回：
+```json
+{"result": "No such a staff with posted ID"}
+```
+
+# 7.修改自己信息
+
+同5
+
+# 8.修改密码
+
+url:/change_password/
+
+必带参数:ID,password
+
+成功返回:
+```json
+{"result": "change password success"}
+```
+
+失败同上
+
+# 9.登出
+
+url:/logout/
+
+无参数
+
+返回
+```json
+{"result": "success"}
 ```
