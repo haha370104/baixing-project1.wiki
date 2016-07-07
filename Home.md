@@ -1,4 +1,18 @@
 Welcome to the baixing-project1 wiki!
+
+# 0.权限说明
+
+    '/logout/': 需要已经登录
+    '/check_login/': 需要尚未登录
+    '/show_staff/': 需要已经登录且有读权限
+    '/show_team_staff/': 需要已经登录且有读权限
+    '/show_department_staff/': 需要已经登录且有读权限
+    '/add_staff/': 需要已经登录且有全部写权限
+    '/edit_staff/': 需要已经登录且有全部写权限
+    '/delete_staff/': 需要已经登录且有全部写权限
+    '/change_password/': 需要已经登录且是写自己
+    '/edit_profile/': 需要已经登录且是写自己
+
 接口文档
 # 1.登陆接口
 
